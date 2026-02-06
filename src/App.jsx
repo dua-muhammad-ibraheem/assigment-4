@@ -23,7 +23,7 @@ export default function App() {
         {/* image */}
         <div className="flex justify-between  h-20 w-auto ">
           <img
-            src="/src/assets/7662f5f30d8dce660edd419ba0402e25043fa3f3 (2).png"
+            src="/src/assets/main-image.png"
             alt="logo"
           />
         </div>
@@ -55,7 +55,7 @@ export default function App() {
           Get started free
         </button>
         <div>
-          <img src="/src/assets/Mask group.png" alt="hero-section-image" />
+          <img src="/src/assets/Mask-group.png" alt="hero-section-image" />
         </div>
       </section>
 
@@ -63,17 +63,17 @@ export default function App() {
       <section className="w-1,140 h-70 text-black flex justify-center items-center flex-col ">
         <h3>Trusted by 100,000+ customers in 90+ countries</h3>
         <div className=" flex justify-center items-center  mt-10 h-15 gap-5">
-          <img src="/src/assets/image 14.png" alt="compony-Name" />
+          <img src="/src/assets/image-14.png" alt="compony-Name" />
 
-          <img src="/src/assets/image 16.png" alt="compony-Name" />
+          <img src="/src/assets/image-16.png" alt="compony-Name" />
 
-          <img src="/src/assets/image 15.png" alt="compony-Name" />
+          <img src="/src/assets/image-15.png" alt="compony-Name" />
 
-          <img src="/src/assets/image 17.png" alt="compony-Name" />
+          <img src="/src/assets/imag-17.png" alt="compony-Name" />
 
-          <img src="/src/assets/image 18.png" alt="compony-Name" />
+          <img src="/src/assets/image-18.png" alt="compony-Name" />
 
-          <img src="/src/assets/image 19.png" alt="compony-Name" />
+          <img src="/src/assets/image-19.png" alt="compony-Name" />
         </div>
 
         <div className="flex  gap-10">
@@ -113,11 +113,13 @@ export default function App() {
             </button>
           </div>
           <div>
-            <img src="/src/assets/image 40.png" alt="section-image" />
+            <img src="/src/assets/image-40.png" alt="section-image" />
           </div>
         </div>
       </section>
 
+
+{/* third section */}
       <div className="max-w-6xl mx-auto px-6 py-20">
         <div className="text-center mb-12 w-full flex flex-col items-center">
           <span className="text-cyan-400 text-[10px] font-bold tracking-[0.2em] uppercase border border-cyan-100 px-2 py-1 rounded">
@@ -133,7 +135,7 @@ export default function App() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="bg-orange-50 p-10 rounded-lg flex flex-col items-center text-center shadow-sm">
             <img
-              src="/src/assets/image 23.png"
+              src="/src/assets/image-23.png"
               alt="badge"
               className="h-24 mb-4"
             />
@@ -144,7 +146,7 @@ export default function App() {
 
           <div className="bg-pink-50 p-10 rounded-lg flex flex-col items-center text-center shadow-sm">
             <img
-              src="/src/assets/image 26.png"
+              src="/src/assets/image-26.png"
               alt="badge"
               className="h-24 mb-4"
             />
@@ -155,7 +157,7 @@ export default function App() {
 
           <div className="bg-cyan-50 p-10 rounded-lg flex flex-col items-center text-center shadow-sm">
             <img
-              src="/src/assets/image 31.png"
+              src="/src/assets/image-27.png"
               alt="badge"
               className="h-24 mb-4"
             />
@@ -166,7 +168,7 @@ export default function App() {
 
           <div className="bg-orange-50 p-10 rounded-lg flex flex-col items-center text-center shadow-sm">
             <img
-              src="/src/assets/image 31.png"
+              src="/src/assets/image-31.png"
               alt="badge"
               className="h-24 mb-4"
             />
@@ -177,7 +179,7 @@ export default function App() {
 
           <div className="bg-pink-50 p-10 rounded-lg flex flex-col items-center text-center shadow-sm">
             <img
-              src="/src/assets/image 32.png"
+              src="/src/assets/image-32.png"
               alt="badge"
               className="h-24 mb-4"
             />
@@ -217,7 +219,7 @@ export default function App() {
           </div>
           <div className="max-w-lg">
             <img 
-              src="/src/assets/Screenshot 2022-08-31 at 12.37 1.png" 
+              src="/src/assets/last.png" 
               alt="section-image" 
               className="w-full h-auto rounded-lg shadow-sm"
             />
