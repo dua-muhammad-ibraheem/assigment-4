@@ -1,5 +1,16 @@
 import React from "react";
 
+// Logo ka naam bohot lamba hai, explorer se copy-paste karein ya asan rename kar dein
+import Imglogo from "./assets/main-image.png";
+
+// Mask-group.png (Dash zaroori hai kyunke aapke folder mein dash hai)
+import Imghero from "./assets/Mask-group.png";
+
+// main-image.png (Jo aapne explorer mein dikhayi hai)
+import ImgLastsection from "./assets/main-image.png";
+
+// image-40.png (Dash check karein)
+import ImgTools from "./assets/image-40.png";
 export default function App() {
   return (
     // div container
@@ -31,10 +42,10 @@ export default function App() {
         {/* link */}
         <div className="flex gap-20 mr-40 pt-9 font-medium text-sm ">
           <a href="#" className="text-black">
-            Compony
+            Company
           </a>
           <a href="#" className="text-black">
-            Contect
+            Contact
           </a>
           <button className="bg-white border  border-cyan-400 text-blue-300 mb-5 px-10 py-2">
             LOGIN
